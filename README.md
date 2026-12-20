@@ -4,13 +4,19 @@
 [![rank](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/yuanzi1005/makefun-meeting-excuse/rank.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
 [![reward](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/yuanzi1005/makefun-meeting-excuse/reward.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
 
-One excuse line (17 words) written to `/output/entry.txt`, for the make.fun bounty "The Funniest Excuse for Missing a Meeting".
+Missed the meeting? This entry blames the calendar: its reminder
+was so polite it sounded like a suggestion rather than a summons.
+The script writes that excuse to `/output/entry.txt` and echoes
+it, for the make.fun bounty "The Funniest Excuse for Missing a
+Meeting".
 
-## Run it
+## Running it
 
 ```sh
 python3 main.py
 ```
+
+No dependencies beyond the Python 3 standard library.
 
 ---
 
